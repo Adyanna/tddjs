@@ -1,0 +1,34 @@
+{
+  "name": "kc-testing-js-base",
+  "version": "1.0.0",
+  "description": "Aplicación base del curso Testing con JS (TDD) de KeepCoding Web Bootcamp",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test:all": "vitest run",
+    
+    "test:unit": "vitest run test/unit",
+    "test:unit:watch": "vitest test/unit",
+
+    "test:integration": "vitest run test/integration",
+    "test:integration:watch": "vitest test/integration",
+
+    "test:coverage": "vitest --coverage.enabled",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "ejs": "^6.0.1",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@vitest/coverage-v8": "^4.1.9",
+    "supertest": "^7.2.2",
+    "vitest": "^4.1.9"
+  }
+}
